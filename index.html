@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Слитые фотки майнда</title>
+</head>
+<body>
+    <h1>Слитые фотки майнда</h1>
+    <ul>
+        <li>
+            <span>8f14e45fceea167a5a36dedd4bea2543.png</span>
+            <button onclick="download('img/img1.png')">скачать</button>
+        </li>
+        <li>
+            <span>3c59dc048e8850243be8079a5c74d079.png</span>
+            <button onclick="download('img/img2.png')">скачать</button>
+        </li>
+        <li>
+            <span>b2f5ff47436671b6e533d8dc36148d4d.png</span>
+            <button onclick="download('img/img3.png')">скачать</button>
+        </li>
+        <li>
+            <span>6b86b273ff34fce19d6b804eff5a3f57.png</span>
+            <button onclick="download('img/img4.png')">скачать</button>
+        </li>
+    </ul>
+
+    <script>
+        function download(file) {
+            const a = document.createElement('a');
+            a.href = file;
+            a.download = file.split('/').pop();
+            document.body.appendChild(a);
+            a.click();
+            a.remove();
+        }
+    </script>
+</body>
+</html>
